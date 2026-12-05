@@ -1,0 +1,3 @@
+/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles/tower_defense.dir
+/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles/edit_cache.dir
+/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles/rebuild_cache.dir
