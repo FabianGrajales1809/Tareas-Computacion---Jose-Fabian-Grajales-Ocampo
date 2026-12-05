@@ -8,10 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/fabiangrajales/Documentos/TowerDefense/Entities.cpp" "CMakeFiles/tower_defense.dir/Entities.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/Entities.cpp.o.d"
-  "/home/fabiangrajales/Documentos/TowerDefense/Map.cpp" "CMakeFiles/tower_defense.dir/Map.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/Map.cpp.o.d"
-  "/home/fabiangrajales/Documentos/TowerDefense/Textures.cpp" "CMakeFiles/tower_defense.dir/Textures.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/Textures.cpp.o.d"
-  "/home/fabiangrajales/Documentos/TowerDefense/main.cpp" "CMakeFiles/tower_defense.dir/main.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/main.cpp.o.d"
+  "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Entities.cpp" "CMakeFiles/tower_defense.dir/Entities.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/Entities.cpp.o.d"
+  "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Map.cpp" "CMakeFiles/tower_defense.dir/Map.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/Map.cpp.o.d"
+  "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Textures.cpp" "CMakeFiles/tower_defense.dir/Textures.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/Textures.cpp.o.d"
+  "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/main.cpp" "CMakeFiles/tower_defense.dir/main.cpp.o" "gcc" "CMakeFiles/tower_defense.dir/main.cpp.o.d"
   "" "tower_defense" "gcc" "CMakeFiles/tower_defense.dir/link.d"
   )
 

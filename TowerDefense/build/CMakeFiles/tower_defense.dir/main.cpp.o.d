@@ -1,5 +1,5 @@
 CMakeFiles/tower_defense.dir/main.cpp.o: \
- /home/fabiangrajales/Documentos/TowerDefense/main.cpp \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/main.cpp \
  /usr/include/stdc-predef.h /usr/include/GL/glew.h \
  /usr/include/c++/15/cstddef \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
@@ -305,7 +305,7 @@ CMakeFiles/tower_defense.dir/main.cpp.o: \
  /usr/include/c++/15/bits/stl_heap.h \
  /usr/include/c++/15/bits/uniform_int_dist.h \
  /usr/include/c++/15/bits/stl_tempbuf.h \
- /home/fabiangrajales/Documentos/TowerDefense/Entities.h \
- /home/fabiangrajales/Documentos/TowerDefense/Shaders.h \
- /home/fabiangrajales/Documentos/TowerDefense/Textures.h \
- /home/fabiangrajales/Documentos/TowerDefense/Map.h
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Entities.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Shaders.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Textures.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Map.h

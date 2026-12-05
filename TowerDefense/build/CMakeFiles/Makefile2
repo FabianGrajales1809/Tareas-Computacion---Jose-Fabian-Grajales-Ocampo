@@ -54,10 +54,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fabiangrajales/Documentos/TowerDefense
+CMAKE_SOURCE_DIR = "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fabiangrajales/Documentos/TowerDefense/build
+CMAKE_BINARY_DIR = "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build"
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -85,14 +85,14 @@ clean: CMakeFiles/tower_defense.dir/clean
 CMakeFiles/tower_defense.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tower_defense.dir/build.make CMakeFiles/tower_defense.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tower_defense.dir/build.make CMakeFiles/tower_defense.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target tower_defense"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=1,2,3,4,5 "Built target tower_defense"
 .PHONY : CMakeFiles/tower_defense.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/tower_defense.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/tower_defense.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" 0
 .PHONY : CMakeFiles/tower_defense.dir/rule
 
 # Convenience name for target.
@@ -102,7 +102,7 @@ tower_defense: CMakeFiles/tower_defense.dir/rule
 # codegen rule for target.
 CMakeFiles/tower_defense.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tower_defense.dir/build.make CMakeFiles/tower_defense.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=1,2,3,4,5 "Finished codegen for target tower_defense"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=1,2,3,4,5 "Finished codegen for target tower_defense"
 .PHONY : CMakeFiles/tower_defense.dir/codegen
 
 # clean rule for target.

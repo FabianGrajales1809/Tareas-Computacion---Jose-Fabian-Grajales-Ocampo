@@ -1,7 +1,7 @@
 CMakeFiles/tower_defense.dir/Map.cpp.o: \
- /home/fabiangrajales/Documentos/TowerDefense/Map.cpp \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Map.cpp \
  /usr/include/stdc-predef.h \
- /home/fabiangrajales/Documentos/TowerDefense/Map.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Map.h \
  /usr/include/c++/15/vector /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -223,6 +223,6 @@ CMakeFiles/tower_defense.dir/Map.cpp.o: \
  /usr/include/glm/detail/type_half.hpp \
  /usr/include/glm/detail/type_half.inl /usr/include/glm/integer.hpp \
  /usr/include/glm/detail/func_integer.inl \
- /home/fabiangrajales/Documentos/TowerDefense/Entities.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Entities.h \
  /usr/include/GLFW/glfw3.h /usr/include/GL/gl.h /usr/include/GL/glext.h \
  /usr/include/KHR/khrplatform.h

@@ -1,7 +1,7 @@
 CMakeFiles/tower_defense.dir/Textures.cpp.o: \
- /home/fabiangrajales/Documentos/TowerDefense/Textures.cpp \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Textures.cpp \
  /usr/include/stdc-predef.h \
- /home/fabiangrajales/Documentos/TowerDefense/stb_image.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/stb_image.h \
  /usr/include/stdio.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -88,8 +88,8 @@ CMakeFiles/tower_defense.dir/Textures.cpp.o: \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/xmmintrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/mmintrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/mm_malloc.h \
- /home/fabiangrajales/Documentos/TowerDefense/Textures.h \
- /home/fabiangrajales/Documentos/TowerDefense/Entities.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Textures.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Entities.h \
  /usr/include/glm/glm.hpp /usr/include/glm/detail/_fixes.hpp \
  /usr/include/glm/detail/setup.hpp /usr/include/c++/15/cassert \
  /usr/include/c++/15/cstddef /usr/include/glm/simd/platform.h \

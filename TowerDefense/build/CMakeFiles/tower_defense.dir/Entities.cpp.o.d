@@ -1,7 +1,7 @@
 CMakeFiles/tower_defense.dir/Entities.cpp.o: \
- /home/fabiangrajales/Documentos/TowerDefense/Entities.cpp \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Entities.cpp \
  /usr/include/stdc-predef.h \
- /home/fabiangrajales/Documentos/TowerDefense/Entities.h \
+ /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Entities.h \
  /usr/include/glm/glm.hpp /usr/include/glm/detail/_fixes.hpp \
  /usr/include/c++/15/cmath /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \

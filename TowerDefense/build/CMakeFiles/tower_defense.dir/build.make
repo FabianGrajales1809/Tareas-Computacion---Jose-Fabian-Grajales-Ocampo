@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fabiangrajales/Documentos/TowerDefense
+CMAKE_SOURCE_DIR = "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fabiangrajales/Documentos/TowerDefense/build
+CMAKE_BINARY_DIR = "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build"
 
 # Include any dependencies generated for this target.
 include CMakeFiles/tower_defense.dir/depend.make
@@ -73,60 +73,60 @@ CMakeFiles/tower_defense.dir/codegen:
 .PHONY : CMakeFiles/tower_defense.dir/codegen
 
 CMakeFiles/tower_defense.dir/main.cpp.o: CMakeFiles/tower_defense.dir/flags.make
-CMakeFiles/tower_defense.dir/main.cpp.o: /home/fabiangrajales/Documentos/TowerDefense/main.cpp
+CMakeFiles/tower_defense.dir/main.cpp.o: /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/main.cpp
 CMakeFiles/tower_defense.dir/main.cpp.o: CMakeFiles/tower_defense.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tower_defense.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/main.cpp.o -MF CMakeFiles/tower_defense.dir/main.cpp.o.d -o CMakeFiles/tower_defense.dir/main.cpp.o -c /home/fabiangrajales/Documentos/TowerDefense/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tower_defense.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/main.cpp.o -MF CMakeFiles/tower_defense.dir/main.cpp.o.d -o CMakeFiles/tower_defense.dir/main.cpp.o -c "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/main.cpp"
 
 CMakeFiles/tower_defense.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tower_defense.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/fabiangrajales/Documentos/TowerDefense/main.cpp > CMakeFiles/tower_defense.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/main.cpp" > CMakeFiles/tower_defense.dir/main.cpp.i
 
 CMakeFiles/tower_defense.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tower_defense.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/fabiangrajales/Documentos/TowerDefense/main.cpp -o CMakeFiles/tower_defense.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/main.cpp" -o CMakeFiles/tower_defense.dir/main.cpp.s
 
 CMakeFiles/tower_defense.dir/Entities.cpp.o: CMakeFiles/tower_defense.dir/flags.make
-CMakeFiles/tower_defense.dir/Entities.cpp.o: /home/fabiangrajales/Documentos/TowerDefense/Entities.cpp
+CMakeFiles/tower_defense.dir/Entities.cpp.o: /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Entities.cpp
 CMakeFiles/tower_defense.dir/Entities.cpp.o: CMakeFiles/tower_defense.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/tower_defense.dir/Entities.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/Entities.cpp.o -MF CMakeFiles/tower_defense.dir/Entities.cpp.o.d -o CMakeFiles/tower_defense.dir/Entities.cpp.o -c /home/fabiangrajales/Documentos/TowerDefense/Entities.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/tower_defense.dir/Entities.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/Entities.cpp.o -MF CMakeFiles/tower_defense.dir/Entities.cpp.o.d -o CMakeFiles/tower_defense.dir/Entities.cpp.o -c "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Entities.cpp"
 
 CMakeFiles/tower_defense.dir/Entities.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tower_defense.dir/Entities.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/fabiangrajales/Documentos/TowerDefense/Entities.cpp > CMakeFiles/tower_defense.dir/Entities.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Entities.cpp" > CMakeFiles/tower_defense.dir/Entities.cpp.i
 
 CMakeFiles/tower_defense.dir/Entities.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tower_defense.dir/Entities.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/fabiangrajales/Documentos/TowerDefense/Entities.cpp -o CMakeFiles/tower_defense.dir/Entities.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Entities.cpp" -o CMakeFiles/tower_defense.dir/Entities.cpp.s
 
 CMakeFiles/tower_defense.dir/Textures.cpp.o: CMakeFiles/tower_defense.dir/flags.make
-CMakeFiles/tower_defense.dir/Textures.cpp.o: /home/fabiangrajales/Documentos/TowerDefense/Textures.cpp
+CMakeFiles/tower_defense.dir/Textures.cpp.o: /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Textures.cpp
 CMakeFiles/tower_defense.dir/Textures.cpp.o: CMakeFiles/tower_defense.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/tower_defense.dir/Textures.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/Textures.cpp.o -MF CMakeFiles/tower_defense.dir/Textures.cpp.o.d -o CMakeFiles/tower_defense.dir/Textures.cpp.o -c /home/fabiangrajales/Documentos/TowerDefense/Textures.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/tower_defense.dir/Textures.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/Textures.cpp.o -MF CMakeFiles/tower_defense.dir/Textures.cpp.o.d -o CMakeFiles/tower_defense.dir/Textures.cpp.o -c "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Textures.cpp"
 
 CMakeFiles/tower_defense.dir/Textures.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tower_defense.dir/Textures.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/fabiangrajales/Documentos/TowerDefense/Textures.cpp > CMakeFiles/tower_defense.dir/Textures.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Textures.cpp" > CMakeFiles/tower_defense.dir/Textures.cpp.i
 
 CMakeFiles/tower_defense.dir/Textures.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tower_defense.dir/Textures.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/fabiangrajales/Documentos/TowerDefense/Textures.cpp -o CMakeFiles/tower_defense.dir/Textures.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Textures.cpp" -o CMakeFiles/tower_defense.dir/Textures.cpp.s
 
 CMakeFiles/tower_defense.dir/Map.cpp.o: CMakeFiles/tower_defense.dir/flags.make
-CMakeFiles/tower_defense.dir/Map.cpp.o: /home/fabiangrajales/Documentos/TowerDefense/Map.cpp
+CMakeFiles/tower_defense.dir/Map.cpp.o: /home/fabiangrajales/Documentos/Tareas\ -\ GitHub/TowerDefense/Map.cpp
 CMakeFiles/tower_defense.dir/Map.cpp.o: CMakeFiles/tower_defense.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/tower_defense.dir/Map.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/Map.cpp.o -MF CMakeFiles/tower_defense.dir/Map.cpp.o.d -o CMakeFiles/tower_defense.dir/Map.cpp.o -c /home/fabiangrajales/Documentos/TowerDefense/Map.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/tower_defense.dir/Map.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tower_defense.dir/Map.cpp.o -MF CMakeFiles/tower_defense.dir/Map.cpp.o.d -o CMakeFiles/tower_defense.dir/Map.cpp.o -c "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Map.cpp"
 
 CMakeFiles/tower_defense.dir/Map.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tower_defense.dir/Map.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/fabiangrajales/Documentos/TowerDefense/Map.cpp > CMakeFiles/tower_defense.dir/Map.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Map.cpp" > CMakeFiles/tower_defense.dir/Map.cpp.i
 
 CMakeFiles/tower_defense.dir/Map.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tower_defense.dir/Map.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/fabiangrajales/Documentos/TowerDefense/Map.cpp -o CMakeFiles/tower_defense.dir/Map.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/Map.cpp" -o CMakeFiles/tower_defense.dir/Map.cpp.s
 
 # Object files for target tower_defense
 tower_defense_OBJECTS = \
@@ -148,7 +148,7 @@ tower_defense: /usr/lib/x86_64-linux-gnu/libGL.so
 tower_defense: /usr/lib/x86_64-linux-gnu/libGLU.so
 tower_defense: /usr/lib/x86_64-linux-gnu/libGLEW.so
 tower_defense: CMakeFiles/tower_defense.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable tower_defense"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable tower_defense"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/tower_defense.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -160,6 +160,6 @@ CMakeFiles/tower_defense.dir/clean:
 .PHONY : CMakeFiles/tower_defense.dir/clean
 
 CMakeFiles/tower_defense.dir/depend:
-	cd /home/fabiangrajales/Documentos/TowerDefense/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/fabiangrajales/Documentos/TowerDefense /home/fabiangrajales/Documentos/TowerDefense /home/fabiangrajales/Documentos/TowerDefense/build /home/fabiangrajales/Documentos/TowerDefense/build /home/fabiangrajales/Documentos/TowerDefense/build/CMakeFiles/tower_defense.dir/DependInfo.cmake "--color=$(COLOR)" tower_defense
+	cd "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense" "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense" "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build" "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build" "/home/fabiangrajales/Documentos/Tareas - GitHub/TowerDefense/build/CMakeFiles/tower_defense.dir/DependInfo.cmake" "--color=$(COLOR)" tower_defense
 .PHONY : CMakeFiles/tower_defense.dir/depend
 

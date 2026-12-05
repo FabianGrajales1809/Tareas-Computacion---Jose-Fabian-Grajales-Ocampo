@@ -8,7 +8,6 @@ const int COLS = 16;
 const float CELL_SIZE = 50.0f;
 
 // Costos y configuración de oleadas
-// Costos y configuración de oleadas
 const int INITIAL_COINS = 50;
 const int INITIAL_BASE_HEALTH = 10;
 
@@ -29,7 +28,7 @@ struct Enemy {
     float speed;
     int health;
     int sides;
-    int type; // 0=Meowth, 1=Ekans, 2=Koffing, 3=Wobbuffet
+    int type; // diferentes pokemones
     int pathIndex;
 };
 
