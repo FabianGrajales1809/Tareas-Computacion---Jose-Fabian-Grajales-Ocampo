@@ -28,6 +28,8 @@ Tarea 7: Este programa adapta el algoritmo de compresión y descompresión de Hu
 
 Tarea 8: Este programa implementa el cálculo del producto punto entre dos vectores de punto flotante simple en C (`Tarea8.c`) utilizando Intel Intrinsics (AVX2 y FMA) de la biblioteca `#include <immintrin.h>` (`_mm256_setzero_ps`, `_mm256_loadu_ps`, `_mm256_fmadd_ps` y `_mm256_storeu_ps`) para procesar 8 elementos de manera simultánea. El código se compila como una biblioteca compartida (`Tarea8.so`) y se manda llamar desde Python (`Tarea8.py`) mediante la biblioteca `ctypes`, validando su exactitud y comparando su tiempo de ejecución contra una versión en Python puro.
 
+Proyecto Final (Pokémon Tower Defense): Este programa implementa un videojuego tipo Tower Defense en C++ utilizando OpenGL moderno (3.3 Core), GLFW, GLEW, GLM y `stb_image.h` para el renderizado de sprites PNG con transparencia. El código está estructurado de forma modular (`Entities`, `Shaders`, `Textures` y `Map`) y cuenta con un mapa de cuadrícula de 12x16 celdas con doble ruta, 3 líneas evolutivas de Pokémon iniciales (Planta, Fuego y Agua) con 3 etapas cada una, 8 tipos de enemigos del Team Rocket con velocidades y resistencias diferenciadas, y una máquina de estados (`MENU`, `PLAYING`, `GAMEOVER` y `VICTORY`) a lo largo de 12 oleadas progresivas.
+
 ## Compilación
 
     *Tarea 1:
@@ -61,3 +63,9 @@ Tarea 8: Este programa implementa el cálculo del producto punto entre dos vecto
     *Tarea 8:
         gcc -O3 -mavx2 -mfma -shared -fPIC Tarea8.c -o Tarea8.so
         python3 Tarea8.py
+
+    *Proyecto Final:
+        mkdir -p build && cd build
+        cmake ..
+        make
+        ./tower_defense
